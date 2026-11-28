@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-11-28T13:00:02.168148-05:00",
+  "updated_at": "2026-11-28T13:30:01.625474-05:00",
   "water_temperature": {
     "current": 44.78,
     "unit": "\u00b0F",
     "entity_id": "sensor.river_temperature_temperature",
     "history": [
-      {
-        "t": "2026-10-29 14:00",
-        "v": 50.9
-      },
       {
         "t": "2026-11-24 04:03",
         "v": 44.78
@@ -306,7 +302,7 @@
         "v": 44.78
       },
       {
-        "t": "2026-11-28 13:00",
+        "t": "2026-11-28 13:30",
         "v": 44.78
       }
     ]
@@ -316,11 +312,6 @@
     "unit": "ft",
     "trend": "steady",
     "entity_id": "sensor.tide_height",
-    "history": [
-      {
-        "t": "2026-10-29 14:00",
-        "v": 5.68
-      }
-    ]
+    "history": []
   }
 }
